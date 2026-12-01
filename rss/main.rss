@@ -1,9 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>boring_news: world</title>
-<link>https://example.invalid/</link>
+<link>https://github.com/serg-bloim/temp</link>
 <description>World news from public feeds, last 7 days</description>
-<lastBuildDate>Tue, 01 Dec 2026 03:33:09 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 03:42:32 GMT</lastBuildDate>
+<item>
+<title>Pregnant inmate who took police vehicle recaptured in New Mexico</title>
+<link>https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6wy9prq22jgo#1</guid>
+<pubDate>Tue, 01 Dec 2026 03:34:54 GMT</pubDate>
+<description>Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.</description>
+</item>
 <item>
 <title>Canada warns some public websites may go offline after detecting AI enabled cyber attack</title>
 <link>https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack</link>
@@ -634,13 +641,6 @@ An A-level student has been referred to the counter-terrorism programme Prevent 
 <guid isPermaLink="false">https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping</guid>
 <pubDate>Mon, 30 Nov 2026 12:20:11 GMT</pubDate>
 <description>Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.</description>
-</item>
-<item>
-<title>Pregnant inmate who took police vehicle recaptured in New Mexico</title>
-<link>https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6wy9prq22jgo#1</guid>
-<pubDate>Mon, 30 Nov 2026 12:15:33 GMT</pubDate>
-<description>Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.</description>
 </item>
 <item>
 <title>Russian tourist killed in South Africa hippo attack</title>
