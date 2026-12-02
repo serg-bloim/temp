@@ -1,5 +1,5 @@
 title: Blog
- description: A small Jekyll-powered blog.
+description: A small Jekyll-powered blog.
 theme: minima
 plugins:
   - jekyll-feed
