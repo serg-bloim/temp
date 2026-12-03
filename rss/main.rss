@@ -3,13 +3,41 @@
 <title>boring_news: world</title>
 <link>https://github.com/serg-bloim/temp</link>
 <description>World news in short, neutral summaries, last 7 days</description>
-<lastBuildDate>Thu, 03 Dec 2026 06:50:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:20:00 GMT</lastBuildDate>
+<item>
+<title>Earth's average temperature for November reached levels of warmth that climate models did not expect for several more years.</title>
+<link>https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat</link>
+<guid isPermaLink="false">boring-news-lede-632</guid>
+<pubDate>Thu, 03 Dec 2026 06:55:46 GMT</pubDate>
+<description>&lt;p&gt;&lt;a href=&quot;https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat&quot;&gt;NPR News&lt;/a&gt;: 'Crazy' November record heat hit levels not expected until the 2030s&lt;/p&gt;</description>
+</item>
+<item>
+<title>Residents in Cuba have been scavenging goods from a cargo ship that sank near a port following the vessel's sinking amid a severe economic crisis.</title>
+<link>https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship</link>
+<guid isPermaLink="false">boring-news-lede-633</guid>
+<pubDate>Thu, 03 Dec 2026 06:42:51 GMT</pubDate>
+<description>&lt;p&gt;&lt;a href=&quot;https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship&quot;&gt;NPR News&lt;/a&gt;: Cubans brave the sea to scavenge goods from a sunken cargo ship&lt;/p&gt;</description>
+</item>
+<item>
+<title>Democratic voters want a fundamental change in US policy towards Israel rather than a return to the previous administration's policies.</title>
+<link>https://www.aljazeera.com/opinions/2026/12/3/hakeem-jeffries-is-already-failing-democratic-voters-on-israel?traffic_source=rss</link>
+<guid isPermaLink="false">boring-news-lede-634</guid>
+<pubDate>Thu, 03 Dec 2026 06:28:13 GMT</pubDate>
+<description>&lt;p&gt;&lt;a href=&quot;https://www.aljazeera.com/opinions/2026/12/3/hakeem-jeffries-is-already-failing-democratic-voters-on-israel?traffic_source=rss&quot;&gt;Al Jazeera&lt;/a&gt;: Hakeem Jeffries is already failing Democratic voters on Israel&lt;/p&gt;</description>
+</item>
 <item>
 <title>Major US technology companies have urged organisations to quickly adopt post-quantum cryptography to protect data from future quantum computers.</title>
 <link>https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption</link>
 <guid isPermaLink="false">boring-news-lede-628</guid>
 <pubDate>Thu, 03 Dec 2026 06:24:45 GMT</pubDate>
 <description>&lt;p&gt;&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption&quot;&gt;Guardian World&lt;/a&gt;: ‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption&lt;/p&gt;</description>
+</item>
+<item>
+<title>Nepal confirmed thousands more deaths from August floods, as 4,000 previously missing victims are now reclassified as deceased.</title>
+<link>https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">boring-news-lede-635</guid>
+<pubDate>Thu, 03 Dec 2026 06:21:46 GMT</pubDate>
+<description>&lt;p&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&amp;amp;at_campaign=rss&quot;&gt;BBC World&lt;/a&gt;: Nepal confirms thousands more deaths from August floods&lt;/p&gt;</description>
 </item>
 <item>
 <title>Proposed laws in Queensland will limit public service workers' workers' compensation claims for psychological injuries and give the industrial relations minister power to halt industrial action. Additionally, the bill repeals a ban on unregistered &quot;red unions.&quot;</title>
@@ -38,6 +66,13 @@
 <guid isPermaLink="false">boring-news-lede-627</guid>
 <pubDate>Thu, 03 Dec 2026 05:37:16 GMT</pubDate>
 <description>&lt;p&gt;&lt;a href=&quot;https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb&quot;&gt;Guardian World&lt;/a&gt;: Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comments&lt;/p&gt;</description>
+</item>
+<item>
+<title>Dashcam footage recorded a Russian drone striking central Kyiv near the opera house.</title>
+<link>https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">boring-news-lede-636</guid>
+<pubDate>Thu, 03 Dec 2026 05:11:47 GMT</pubDate>
+<description>&lt;p&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;amp;at_campaign=rss&quot;&gt;BBC World&lt;/a&gt;: Watch: Moment drone strike hits near Kyiv Opera House&lt;/p&gt;</description>
 </item>
 <item>
 <title>The Trump administration opposes the International Criminal Court, and the United States is not an ICC member.</title>
@@ -131,6 +166,13 @@
 <description>&lt;p&gt;&lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss&quot;&gt;Al Jazeera&lt;/a&gt;: Congress votes to release more Epstein files&lt;/p&gt;</description>
 </item>
 <item>
+<title>Norway removed Nobel Peace Prize chair Jørgen Watne Frydnes in a rare move. Defenders believe the departure could question the committee's independence.</title>
+<link>https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">boring-news-lede-637</guid>
+<pubDate>Thu, 03 Dec 2026 04:17:36 GMT</pubDate>
+<description>&lt;p&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&amp;amp;at_campaign=rss&quot;&gt;BBC World&lt;/a&gt;: Norway ousts Nobel Peace Prize chair in rare move&lt;/p&gt;</description>
+</item>
+<item>
 <title>A study by Anthropic found that Claude users who engage with artificial intelligence intentionally report greater wellbeing, comparable to the general public.</title>
 <link>https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss</link>
 <guid isPermaLink="false">boring-news-lede-610</guid>
@@ -150,6 +192,13 @@
 <guid isPermaLink="false">boring-news-lede-611</guid>
 <pubDate>Thu, 03 Dec 2026 03:38:40 GMT</pubDate>
 <description>&lt;p&gt;&lt;a href=&quot;https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb&quot;&gt;Guardian World&lt;/a&gt;: Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet&lt;/p&gt;</description>
+</item>
+<item>
+<title>Some Afghan nationals, including former government workers, face deportation from the United States despite fearing reprisals upon returning to their home country.</title>
+<link>https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">boring-news-lede-638</guid>
+<pubDate>Thu, 03 Dec 2026 03:32:31 GMT</pubDate>
+<description>&lt;p&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&amp;amp;at_campaign=rss&quot;&gt;BBC World&lt;/a&gt;: Afghans face deportation from US despite fears for their safety&lt;/p&gt;</description>
 </item>
 <item>
 <title>Journalist Maria Ressa informed the ICC that murders linked to the drug war began when Duterte took office in 2016.</title>
