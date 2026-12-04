@@ -3,13 +3,48 @@
 <title>boring_news: world</title>
 <link>https://github.com/serg-bloim/temp</link>
 <description>World news in short, neutral summaries, last 7 days</description>
-<lastBuildDate>Fri, 04 Dec 2026 14:20:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 14:50:00 GMT</lastBuildDate>
+<item>
+<title>US Loses Jobs in November as Labor Department Revises Figures Downward</title>
+<link>https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november</link>
+<guid isPermaLink="false">boring-news-lede-1220</guid>
+<pubDate>Fri, 04 Dec 2026 13:41:07 GMT</pubDate>
+<description>&lt;p&gt;The US lost 6,000 jobs in November while the unemployment rate decreased slightly to 4.0%, according to data published by the Labor Department on Friday. Additionally, the department revised down employment figures for the previous two months by a combined 78,000 fewer jobs.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november&quot;&gt;Guardian World&lt;/a&gt;: US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions&lt;/p&gt;</description>
+</item>
+<item>
+<title>More infant remains recovered at former mother-and-babies home</title>
+<link>https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">boring-news-lede-1219</guid>
+<pubDate>Fri, 04 Dec 2026 13:37:02 GMT</pubDate>
+<description>&lt;p&gt;A total of 130 children's bodies have now been found at a former mother-and-babies home since the operation started in July 2025.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&amp;amp;at_campaign=rss&quot;&gt;BBC World&lt;/a&gt;: More infant remains recovered at former mother-and-babies home&lt;/p&gt;</description>
+</item>
+<item>
+<title>Letters Reveal Jackie Kennedy's Pink Suit May Have Been Real Chanel</title>
+<link>https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction</link>
+<guid isPermaLink="false">boring-news-lede-1218</guid>
+<pubDate>Fri, 04 Dec 2026 13:33:01 GMT</pubDate>
+<description>&lt;p&gt;Correspondence going up for auction at Sotheby's suggests that Jackie Kennedy secretly ordered Paris couture, indicating that her famous pink suit worn in 1963 may have been real Chanel rather than an American-made copy as officially maintained.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction&quot;&gt;Guardian World&lt;/a&gt;: Jackie Kennedy’s pink suit may have been real Chanel after all, letters reveal&lt;/p&gt;</description>
+</item>
+<item>
+<title>Russia Suffers Heavy Casualties in Ukraine</title>
+<link>https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss</link>
+<guid isPermaLink="false">boring-news-lede-1217</guid>
+<pubDate>Fri, 04 Dec 2026 13:32:28 GMT</pubDate>
+<description>&lt;p&gt;Russia lost 68,000 soldiers in November to gain 20 square kilometres of Ukraine. Ukraine has become more effective at intercepting infiltrations, but Starshield restrictions hamper its air defence.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss&quot;&gt;Al Jazeera&lt;/a&gt;: Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine&lt;/p&gt;</description>
+</item>
 <item>
 <title>Trump Administration Opposes Artificial Intelligence Regulation Amid Calls for Oversight</title>
 <link>https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation</link>
 <guid isPermaLink="false">boring-news-lede-1214</guid>
 <pubDate>Fri, 04 Dec 2026 13:06:12 GMT</pubDate>
 <description>&lt;p&gt;As artificial intelligence safety threats, hacking, and scams increase, the Trump administration has opposed regulation in the name of AI development. Donald Trump prevented the firing of Nvidia CEO Jensen Huang despite questions regarding restricted technology access, and Congress has not passed legislation to mitigate risks from American AI firms.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation&quot;&gt;Guardian World&lt;/a&gt;: As Trump fails to regulate AI, states are jumping in to lead the fight&lt;/p&gt;</description>
+</item>
+<item>
+<title>Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad</title>
+<link>https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss</link>
+<guid isPermaLink="false">boring-news-lede-1216</guid>
+<pubDate>Fri, 04 Dec 2026 13:05:17 GMT</pubDate>
+<description>&lt;p&gt;Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss&quot;&gt;Al Jazeera&lt;/a&gt;: Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad&lt;/p&gt;</description>
 </item>
 <item>
 <title>Reflecting on Afghanistan's Bonn Agreement Years Later</title>
@@ -31,6 +66,13 @@
 <guid isPermaLink="false">boring-news-lede-1211</guid>
 <pubDate>Fri, 04 Dec 2026 12:48:12 GMT</pubDate>
 <description>&lt;p&gt;Bonhams has withdrawn an ancient Greek antiquity from its London auction amid claims that it had been looted. The auction house had initially refused to cancel the sale of lot 54, a 4th-century BC marble grave stele.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims&quot;&gt;Guardian World&lt;/a&gt;: Bonhams withdraws ancient Greek object from London auction after looting claims&lt;/p&gt;</description>
+</item>
+<item>
+<title>Emma Thompson joins the Garrick Club</title>
+<link>https://www.theguardian.com/uk-news/2026/dec/04/emma-thompson-latest-woman-to-join-formerly-all-male-garrick-club</link>
+<guid isPermaLink="false">boring-news-lede-1215</guid>
+<pubDate>Fri, 04 Dec 2026 12:45:49 GMT</pubDate>
+<description>&lt;p&gt;Actor Emma Thompson has joined the formerly all-male Garrick Club in London. The exclusive club voted to allow female members in 2024 after existing as all-male since its inception in 1831.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.theguardian.com/uk-news/2026/dec/04/emma-thompson-latest-woman-to-join-formerly-all-male-garrick-club&quot;&gt;Guardian World&lt;/a&gt;: Emma Thompson becomes latest woman to join formerly all-male Garrick Club&lt;/p&gt;</description>
 </item>
 <item>
 <title>Student Jailed for Life for Murder Inspired by Television Show</title>
